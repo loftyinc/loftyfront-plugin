@@ -1,0 +1,15 @@
+{
+  "name": "loftyfront",
+  "owner": {
+    "name": "LoftyFront",
+    "url": "https://loftyfront.com"
+  },
+  "description": "The LoftyFront plugin: tools and skills for your LoftyFront website.",
+  "plugins": [
+    {
+      "name": "loftyfront",
+      "source": "./",
+      "description": "LoftyFront website tools for Claude."
+    }
+  ]
+}

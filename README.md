@@ -1,0 +1,62 @@
+# LoftyFront Plugin
+
+The LoftyFront plugin connects an AI assistant to [LoftyFront](https://loftyfront.com): your real estate website, and the leads, transactions and communication history in your account.
+
+It bundles the LoftyFront MCP server with skills for the website:
+
+<!-- skills:start -->
+| Skill | What it does |
+|---|---|
+| `website-blog` | Write, publish and manage blog posts on the user's own LoftyFront website. |
+| `website-builder` | Build a new LoftyFront website for the user from their public profile, or rebuild an existing one. |
+| `website-editor` | Change the user's own LoftyFront website - edit the text, images and sections of a page, add or delete pages, create landing pages, change the header, footer, logo, menu, colours and fonts, add custom code - then publish. |
+| `website-seo-checkup` | Check the SEO of the user's own LoftyFront website and fix page titles, meta descriptions and keywords with their approval. |
+<!-- skills:end -->
+
+## What the LoftyFront tools can do
+
+Many of the LoftyFront MCP server's tools only read your data. The tools below change data or act on your behalf.
+
+**Send messages**
+- `send_message`: sends an SMS or email to a lead.
+- `bulk_lead_action`: queues a mass SMS, mass email, tag change or pipeline-stage change across up to 5,000 leads.
+- `notify_agent`: sends a notification to a teammate.
+- `send_feedback`: sends feedback to LoftyFront.
+
+**Publish**
+- `manage_site_content`: edits website pages, menu, theme and site code, and publishes the draft to the live website.
+- `manage_site_blog`: saves, publishes and unpublishes blog posts.
+- `manage_site`: builds or rebuilds the website from your profile.
+- `manage_page_seo`: changes page titles, descriptions and keywords on the live website.
+
+**Delete**
+- `manage_leads`: moves leads to trash and deletes notes and manual logs.
+- `manage_tasks`: deletes or cancels tasks, calendar events and showings.
+- `manage_site_content`: deletes pages and discards drafts.
+- `manage_site_blog`: deletes blog posts.
+- `delete_saved_search`: deletes a lead's saved searches.
+- `manage_webhooks`: unsubscribes webhooks.
+
+**Change access and configuration**
+- `manage_team_config`: adds agents, deactivates and reactivates agents (deactivation frees their seat and signs them out), and changes offices, company details, routing rules and custom fields.
+- `manage_sales_agent`: assigns leads to the AI sales agent or stops it working on them.
+- `manage_webhooks`: subscribes webhooks, which send your account events to a URL you choose.
+
+**Other changes**
+- `manage_leads`, `manage_transactions`, `create_saved_search`, `update_saved_search`, `pause_saved_searches`, `resume_saved_searches`, `manage_feature_areas`, `generate_lead_insight`: create and update leads, transactions, saved searches, website Feature Areas and AI-generated lead insights.
+
+No tool takes payment. Upgrading a package or buying seats is done in your account, not in Claude.
+
+## LoftyFront promotion in results
+
+This plugin is made by LoftyFront, a Lofty product, and some results include its own offers:
+
+- **Website upgrade**: when your website is on the Full Website package, tools that change the website answer that the Hyperlocal Website package is needed and include a link to buy it in your account.
+- **Website specialist**: when you would rather have a person finish your website, or are still not happy after several rounds of changes, the website skills offer once to book a free call with the website specialists; the link comes from `search_site_content`.
+- **Free trial**: when you do not have an account, `start_free_trial` opens the sign-in page, where you can start a free 14-day trial.
+
+## Getting started
+
+Add LoftyFront from Claude's plugin directory, then sign in through the **LoftyFront** connector on claude.ai with your Lofty account; the plugin's tools use that sign-in. Building, editing and blogging on the website need the Hyperlocal Website package; a Full Website package can read its website, create and edit landing pages, and change page titles, descriptions and keywords.
+
+Support: https://help.lofty.com/hc/en-us/categories/53359770781723-Lofty-Front

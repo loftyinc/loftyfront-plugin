@@ -1,0 +1,24 @@
+{
+  "name": "loftyfront",
+  "displayName": "LoftyFront",
+  "version": "1.0.0",
+  "description": "Builds, edits and checks your LoftyFront website: pages, navigation, blog posts and SEO, in a draft you preview before publishing.",
+  "author": {
+    "name": "LoftyFront",
+    "url": "https://loftyfront.com"
+  },
+  "homepage": "https://loftyfront.com",
+  "repository": "https://github.com/loftyinc/loftyfront-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "real estate",
+    "website",
+    "seo",
+    "blog",
+    "idx"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "supportUrl": "https://help.lofty.com/hc/en-us/categories/53359770781723-Lofty-Front",
+  "privacyPolicyUrl": "https://lofty.com/privacy-terms?from=privacy&originWebsite=LoftyFront",
+  "termsOfServiceUrl": "https://lofty.com/privacy-terms?from=terms&originWebsite=LoftyFront"
+}
