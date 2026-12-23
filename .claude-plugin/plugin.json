@@ -1,7 +1,7 @@
 {
   "name": "loftyfront",
   "displayName": "LoftyFront",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Builds, edits and checks your LoftyFront website: pages, navigation, blog posts and SEO, in a draft you preview before publishing.",
   "author": {
     "name": "LoftyFront",
