@@ -1,8 +1,8 @@
 {
   "name": "loftyfront",
   "displayName": "LoftyFront",
-  "version": "1.0.1",
-  "description": "Builds, edits and checks your LoftyFront website: pages, navigation, blog posts and SEO, in a draft you preview before publishing.",
+  "version": "1.0.2",
+  "description": "Builds, edits and checks your LoftyFront website: pages, navigation, blog posts and SEO, in a draft you preview before publishing. It can send messages to leads and teammates, publish to your live website, and delete records and pages.",
   "author": {
     "name": "LoftyFront",
     "url": "https://loftyfront.com"
